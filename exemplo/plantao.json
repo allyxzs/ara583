@@ -1,0 +1,164 @@
+{
+  "posto": "Residencial Horizonte (fictício)",
+  "vigilante": "Carlos M. (fictício)",
+  "turno_inicio": "2026-12-15T18:00",
+  "agora": "2026-12-15T22:00",
+  "pontos": [
+    {
+      "id": "portaria",
+      "nome": "Portaria",
+      "intervalo_min": 60
+    },
+    {
+      "id": "garagem",
+      "nome": "Garagem subsolo",
+      "intervalo_min": 90
+    },
+    {
+      "id": "salao",
+      "nome": "Salão de festas",
+      "intervalo_min": 120
+    },
+    {
+      "id": "quadra",
+      "nome": "Quadra e playground",
+      "intervalo_min": 120
+    },
+    {
+      "id": "maquinas",
+      "nome": "Casa de máquinas",
+      "intervalo_min": 180
+    }
+  ],
+  "registros_ronda": [
+    {
+      "ponto_id": "portaria",
+      "horario": "2026-12-15T18:05",
+      "vigilante": "Carlos M."
+    },
+    {
+      "ponto_id": "portaria",
+      "horario": "2026-12-15T19:05",
+      "vigilante": "Carlos M."
+    },
+    {
+      "ponto_id": "portaria",
+      "horario": "2026-12-15T20:05",
+      "vigilante": "Carlos M."
+    },
+    {
+      "ponto_id": "portaria",
+      "horario": "2026-12-15T21:05",
+      "vigilante": "Carlos M."
+    },
+    {
+      "ponto_id": "garagem",
+      "horario": "2026-12-15T18:20",
+      "vigilante": "Carlos M."
+    },
+    {
+      "ponto_id": "garagem",
+      "horario": "2026-12-15T19:50",
+      "vigilante": "Carlos M.",
+      "observacao": "vaga 12 com farol aceso; morador avisado"
+    },
+    {
+      "ponto_id": "garagem",
+      "horario": "2026-12-15T21:20",
+      "vigilante": "Carlos M."
+    },
+    {
+      "ponto_id": "salao",
+      "horario": "2026-12-15T18:40",
+      "vigilante": "Carlos M."
+    },
+    {
+      "ponto_id": "salao",
+      "horario": "2026-12-15T20:40",
+      "vigilante": "Carlos M.",
+      "observacao": "trancado, luzes apagadas"
+    },
+    {
+      "ponto_id": "quadra",
+      "horario": "2026-12-15T19:10",
+      "vigilante": "Carlos M."
+    },
+    {
+      "ponto_id": "maquinas",
+      "horario": "2026-12-15T18:30",
+      "vigilante": "Carlos M.",
+      "observacao": "bombas em automático, sem vazamento"
+    }
+  ],
+  "acessos": [
+    {
+      "nome": "Ana P. (fictícia)",
+      "tipo": "morador",
+      "entrada": "2026-12-15T18:12",
+      "destino": "bloco B, ap. 704"
+    },
+    {
+      "nome": "Entregador (fictício)",
+      "tipo": "entrega",
+      "entrada": "2026-12-15T19:02",
+      "saida": "2026-12-15T19:09",
+      "destino": "portaria"
+    },
+    {
+      "nome": "Técnico de elevador (fictício)",
+      "tipo": "prestador",
+      "entrada": "2026-12-15T16:30",
+      "destino": "casa de máquinas"
+    },
+    {
+      "nome": "Visita ap. 302 (fictícia)",
+      "tipo": "visitante",
+      "entrada": "2026-12-15T20:15",
+      "destino": "bloco A, ap. 302"
+    },
+    {
+      "nome": "Morador bloco C (fictício)",
+      "tipo": "morador",
+      "entrada": "2026-12-15T17:40",
+      "saida": "2026-12-15T21:05",
+      "destino": "bloco C"
+    }
+  ],
+  "ocorrencias": [
+    {
+      "id": "OC-101",
+      "titulo": "Lâmpada queimada na garagem",
+      "local": "garagem subsolo",
+      "severidade": "baixa",
+      "status": "aberta",
+      "aberta_em": "2026-12-15T19:52"
+    },
+    {
+      "id": "OC-102",
+      "titulo": "Portão de pedestres não trava sozinho",
+      "local": "portaria",
+      "severidade": "alta",
+      "status": "em_andamento",
+      "aberta_em": "2026-12-15T14:20",
+      "descricao": "síndico acionou a serralheria; ronda reforçada no local"
+    },
+    {
+      "id": "OC-103",
+      "titulo": "Barulho após o horário no salão",
+      "local": "salão de festas",
+      "severidade": "media",
+      "status": "resolvida",
+      "aberta_em": "2026-12-14T23:10",
+      "resolvida_em": "2026-12-14T23:45"
+    },
+    {
+      "id": "OC-104",
+      "titulo": "Cerca do fundo com vão aberto",
+      "local": "quadra",
+      "severidade": "critica",
+      "status": "aberta",
+      "aberta_em": "2026-12-15T19:15",
+      "descricao": "isolado com fita; aguardando manutenção predial"
+    }
+  ]
+}
