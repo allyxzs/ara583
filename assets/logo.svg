@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 583 Segurança Patrimonial">
+  <rect width="240" height="240" rx="28" fill="#734634"/>
+  <rect x="52" y="96" width="136" height="96" fill="#efe6cf" stroke="#4a3826" stroke-width="7"/>
+  <polygon points="38,98 120,44 202,98" fill="#4a3826"/>
+  <rect x="66" y="112" width="52" height="38" fill="#22384a" stroke="#22201c" stroke-width="5"/>
+  <circle cx="106" cy="124" r="4" fill="#ff5a4d"/>
+  <rect x="72" y="136" width="40" height="4" fill="#d8ffd8"/>
+  <rect x="130" y="110" width="44" height="64" fill="#fdf6df" stroke="#b8a67c" stroke-width="3"/>
+  <line x1="137" y1="126" x2="167" y2="126" stroke="#c9d4e0" stroke-width="3"/>
+  <line x1="137" y1="140" x2="167" y2="140" stroke="#c9d4e0" stroke-width="3"/>
+  <line x1="137" y1="154" x2="158" y2="154" stroke="#c9d4e0" stroke-width="3"/>
+  <circle cx="120" cy="76" r="13" fill="#ffb84d" stroke="#2c2013" stroke-width="4"/>
+  <text x="120" y="222" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#f2e7c9">ARA 583</text>
+</svg>
